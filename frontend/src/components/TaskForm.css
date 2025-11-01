@@ -1,0 +1,2 @@
+form.task-form { display:flex; gap:8px; margin-bottom:20px; }
+input,select,button{padding:6px;}
